@@ -8,6 +8,9 @@
 [submodule "RCDT"]
 	path = RCDT
 	url = https://github.com/BIMSBbioinfo/RCDT
+[submodule "RSTalign"]
+	path = RSTalign
+	url = https://github.com/BIMSBbioinfo/RSTalign
 [submodule "VoltRon"]
 	path = VoltRon
 	url = https://github.com/BIMSBbioinfo/VoltRon
