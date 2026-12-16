@@ -11,6 +11,9 @@
 [submodule "RSTalign"]
 	path = RSTalign
 	url = https://github.com/BIMSBbioinfo/RSTalign
+[submodule "Rcppz5"]
+	path = Rcppz5
+	url = https://github.com/BIMSBbioinfo/Rcppz5
 [submodule "VoltRon"]
 	path = VoltRon
 	url = https://github.com/BIMSBbioinfo/VoltRon
