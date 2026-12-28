@@ -26,6 +26,9 @@
 [submodule "ZarrDataFrame"]
 	path = ZarrDataFrame
 	url = https://github.com/BIMSBbioinfo/ZarrDataFrame
+[submodule "beachmat.zarr"]
+	path = beachmat.zarr
+	url = https://github.com/BIMSBbioinfo/beachmat.zarr
 [submodule "rbcpd"]
 	path = rbcpd
 	url = https://github.com/BIMSBbioinfo/rbcpd
